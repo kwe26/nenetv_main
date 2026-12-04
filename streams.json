@@ -1,0 +1,7 @@
+{
+    "ddnews": "https://streams.tangotv.in/DDNEWS/ORIGIN/index.m3u8",
+    "bbcnews": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8",
+    "ebs1tv": "https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8",
+    "rttv": "https://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8",
+    "kcntv": "https://stream.intchoson.com/kctv/index.m3u8"
+}
