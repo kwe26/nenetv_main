@@ -1,6 +1,7 @@
 
 import express from "express";
 import { Readable } from "node:stream";
+import { channels } from "./buildChannelList";
 
 const app = express();
 
@@ -8,6 +9,10 @@ app.use(express.static("web"));
 
 app.get("/", (req, res) => {
     res.sendFile("web/index.html")
+})
+
+app.get("/list/channels", async (req, res) => {
+    res.json(await channels());
 })
 
 app.get("/proxy/channel/:channel", async (req, res) => {
