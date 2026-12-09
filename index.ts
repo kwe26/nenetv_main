@@ -7,6 +7,13 @@ const app = express();
 
 app.use(express.static("web"));
 
+app.get("/index", (req, res) => {
+    res.json({
+        status: true,
+        message: "all ok!"
+    });
+});
+
 app.get("/", (req, res) => {
     res.sendFile("web/index.html")
 })
