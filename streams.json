@@ -3,5 +3,6 @@
     "bbcnews": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8",
     "ebs1tv": "https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8",
     "rttv": "https://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8",
-    "kcntv": "https://stream.intchoson.com/kctv/index.m3u8"
+    "kcntv1": "https://stream.intchoson.com/kctv/index.m3u8",
+    "kcntv": "https://live.koryocdn.org/kctv/index.m3u8"
 }

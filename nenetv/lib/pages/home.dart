@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:material_3_expressive/material_3_expressive.dart';
 import 'package:http/http.dart' as http;
 import 'package:nenetv/config.dart';
+import 'package:nenetv/pages/routes/home.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
@@ -58,17 +59,17 @@ class _HomePageState extends State<HomePage> {
       //     ? Color.fromRGBO(55, 44, 48, 1)
       //     : Color.fromRGBO(238, 187, 240, 1),
       appBar: M3EAppBar.top(
-        titleText: 'NeneTV',
+        titleText: 'Welcome to NeneTV',
         subtitleText: null,
         centerTitle: false,
-        variant: M3EAppBarVariant.small,
+        variant: M3EAppBarVariant.mediumFlexible,
         hideMode: M3EAppBarHideMode.none,
-        density: M3EAppBarDensity.compact,
+        density: M3EAppBarDensity.regular,
         shapeFamily: M3EAppBarShapeFamily.square,
         safeArea: true,
         actions: const <Widget>[],
       ),
-      body: Center(child: Text("data")),
+      body: indexSel == 0 ? HomeRoute() : Center(child: Icon(Icons.error),),
       bottomNavigationBar: M3ENavigationBar(
         destinations: const <M3ENavigationBarDestination>[
           M3ENavigationBarDestination(icon: Icon(M3EIcons.home), label: 'Home'),
